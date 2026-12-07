@@ -540,6 +540,23 @@ Follow the instructions in `translation/review-prompt.md`, with TARGET_LANG = fr
             <uicontrol>Deliverables</uicontrol> page and publish the French deliverables the same
           way you publish the English ones.</p>
       </section>
+      <section id="french-manual">
+        <title>See the result: the Content Fusion Cloud manual in French</title>
+        <p>The workflow in this post is the one we use to translate the <xref format="html"
+            scope="external"
+            href="https://org-syncro.contentfusiondocs.com/dmspm4i788985c08a2k7okedcs5fvcf1ure6hlm1ag38uq2g/hotfixes-cf.2Fcloud/d--content-fusion-cloud--wh--fr/index.html"
+            >Content Fusion Cloud user guide, in French</xref>.</p>
+        <p>You can switch to the English version at any time with the language selector in the
+          header of every page. We added it with a small customization of the WebHelp publishing
+          template: click the globe icon and choose <uicontrol>English</uicontrol>.</p>
+        <fig id="fig_language_selector">
+          <title>The language selector in the French manual</title>
+          <image href="../images/cf-cloud-language-selector.png" placement="break">
+            <alt>The header of the WebHelp manual, with a globe icon that opens a menu listing
+              English and Français. Français is selected.</alt>
+          </image>
+        </fig>
+      </section>
     </body>
   </topic>
 
@@ -548,7 +565,9 @@ Follow the instructions in `translation/review-prompt.md`, with TARGET_LANG = fr
     <body>
       <p>In this post, we showed how we used <ph>Content Fusion</ph> to translate one of our own
         manuals, the <b>Content Fusion Cloud</b> user guide, into French. You can follow the same
-        workflow, and adapt it to translate your own DITA publications into any language.</p>
+        workflow, and adapt it to translate your own DITA publications into any language. You can
+          <xref href="#integrate/french-manual">read the result</xref>: the French manual is
+        published.</p>
       <p>Two things turn a fluent translation into one that matches your product:</p>
       <ul>
         <li><b>Teach the agent your product.</b> We showed how to integrate the product's UI strings
