@@ -141,9 +141,9 @@
           resource folder (<codeph>fusion</codeph> for <ph>Content Fusion</ph>) and
             <codeph>&lt;lang></codeph> is the language tag.</p>
         <p>All these files are public. You can find them in the <xref format="html"
-            scope="external" href="https://github.com/oxygenxml/userguide/tree/master/.contentfusion/i18n"
+            scope="external" href="https://github.com/oxygenxml/userguide/tree/hotfixes/29.0/.contentfusion/i18n"
             ><filepath>.contentfusion/i18n</filepath> folder</xref> of the <xref format="html"
-            scope="external" href="https://github.com/oxygenxml/userguide">Oxygen user guide
+              scope="external" href="https://github.com/oxygenxml/userguide/tree/hotfixes/29.0">Oxygen user guide
             repository</xref> on GitHub, and use them as a starting point for your own
           manuals.</p>
       </section>
@@ -544,8 +544,8 @@ Follow the instructions in `translation/review-prompt.md`, with TARGET_LANG = fr
         <title>See the result: the Content Fusion Cloud manual in French</title>
         <p>The workflow in this post is the one we use to translate the <xref format="html"
             scope="external"
-            href="https://org-syncro.contentfusiondocs.com/dmspm4i788985c08a2k7okedcs5fvcf1ure6hlm1ag38uq2g/hotfixes-cf.2Fcloud/d--content-fusion-cloud--wh--fr/index.html"
-            >Content Fusion Cloud user guide, in French</xref>.</p>
+            href="https://org-syncro.contentfusiondocs.com/dmspm4i788985c08a2k7okedcs5fvcf1ure6hlm1ag38uq2g/hotfixes.2F29..0/d--content-fusion-cloud--wh--fr/index.html"
+            >Content Fusion Cloud user guide in French</xref>.</p>
         <p>You can switch to the English version at any time with the language selector in the
           header of every page. We added it with a small customization of the WebHelp publishing
           template: click the globe icon and choose <uicontrol>English</uicontrol>.</p>
