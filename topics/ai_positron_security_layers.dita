@@ -108,6 +108,13 @@
                             to cap how much project content may be sent to the AI engine.</p>
                         <p>You can also restrict where tools are allowed to read and write by using the <uicontrol>Limit read/write access to</uicontrol> setting. By default, access is restricted to the project directory and the directory of the current root map.</p>
                         <p>In other words, AI Positron does not have to search your entire machine. You can narrow its working area to the places that make sense for the current documentation project.</p>
+                        <p>Starting with AI Positron 9.0, files explicitly attached to the chat can
+                            also be read when they are outside the normally permitted locations.
+                            This access is limited to the conversation and its sub-agents and does
+                            not allow those files to be modified. Files excluded by
+                            <filepath>.ai-ignore</filepath> rules remain excluded. See the <xref
+                                href="https://www.oxygenxml.com/ai_positron_desktop/whats_new.html#read_attached_files_desktop"
+                                format="html" scope="external">release notes</xref>.</p>
                     </dd>
                 </dlentry>
                 <dlentry>
@@ -134,8 +141,13 @@
                             The <xref
                                 href="https://www.oxygenxml.com/doc/ug-positron-desktop/ai/unsafe_tool_approval_preferences.html"
                                 format="html" scope="external">Unsafe Tool Auto-Approval
-                                Preferences</xref> page lets you review and manage which tool
-                            prefixes are always allowed.</p>
+                                Preferences</xref> page lets you review and manage which tool                                prefixes are always allowed.</p>
+                        <p>In AI Positron 9.0, the <xref
+                                href="https://www.oxygenxml.com/doc/ug-positron-desktop/ai/oxygen_mcp_server_preferences.html"
+                                format="html" scope="external">Oxygen MCP Server Preferences</xref>
+                            also allow you to choose which tools or categories are offered to
+                            external AI assistants. Tools from MCP servers configured in AI
+                            Positron are not shared by default and can be shared by opting in.</p>
                     </dd>
                 </dlentry>
                 <dlentry>
@@ -214,7 +226,7 @@
                     secrets in the <xref
                         href="https://www.oxygenxml.com/doc/ug-positron-desktop/ai/privacy_preferences.html"
                         format="html" scope="external">Privacy Preferences</xref> page.</li>
-                <li>Use <filepath>.aiignore</filepath> files to exclude confidential folders from AI processing.</li>
+                <li>Use <filepath>.ai-ignore</filepath> files to exclude confidential folders from AI processing.</li>
                 <li>Keep project-based RAG enabled only for the folders that should actually contribute context, and use confirmation prompts when needed.</li>
                 <li>Be conservative with MCP integrations. Prefer read-only or narrowly scoped servers where possible, and review unsafe tool approvals regularly.</li>
                 <li>Share project-level preferences when you want a team to follow the same guardrails.</li>

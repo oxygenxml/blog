@@ -23,6 +23,12 @@
                 <filepath>Word</filepath>, <filepath>Markdown</filepath>, images) to <b>create
                 documentation drafts</b>, <b>explore</b>, and <b>make changes</b> in the current
             project.</p>
+        <p>Starting with AI Positron 9.0, large text attachments of 100 KB or more are read in
+            parts as needed, rather than being sent in full with every message. Large PDF and Word
+            documents are split into sections, large Excel workbooks are converted to CSV files per
+            sheet, and large PowerPoint presentations are converted to Markdown. See the <xref
+                href="https://www.oxygenxml.com/ai_positron_desktop/whats_new.html#large_attachments_desktop"
+                format="html" scope="external">release notes</xref> for details.</p>
         <p>The chat view in any <b>AI Assistant</b> application like <uicontrol>AI
                 Positron</uicontrol> is the new <uicontrol>console</uicontrol>; you use it to
                 <b>direct</b> the AI, <b>affect changes</b>, <b>preview</b> them, and refine until
@@ -138,7 +144,8 @@
                         resolve a content reference to the referenced content, or to find key
                         definitions that match a specific product name. In newer versions, it can
                         also delegate well-scoped investigations to sub-agents and you can follow
-                        them in live conversation tabs. For example, you can run
+                        them in live conversation tabs. In version 9.0, independent sub-agents can
+                        also run in parallel in the background. For example, you can run
                         prompts like this in the chat view:<codeblock id="codeblock_dnm_rmg_2hc">Replace in the current file all product names with 
 defined key references</codeblock>or:<codeblock id="codeblock_wmz_smg_2hc">Use the attached documents to create a DITA XML topic, 
 add related links in the topic to similar ones, find 
@@ -160,7 +167,8 @@ from the project</codeblock><p>
                     <li><b>Agent</b> - Generic agent useful for exploring and making changes to a
                         variety of projects.</li>
                     <li><b>Planner</b> - An AI agent which takes a complex task, divides it in
-                        smaller tasks and calls sub-agents to sequentially finish each sub-task.
+                        smaller tasks and calls sub-agents to finish each sub-task. Independent
+                        sub-tasks can be handled in parallel in AI Positron 9.0.
                         Example of prompt ideas for using the
                         <b>Planner</b>:<codeblock>Find all places in the project where there are DITA content 
 references and replace them with content key references.</codeblock></li>
@@ -176,6 +184,16 @@ PDF or Word document containing the documentation for a project/feature.</codebl
                 by the LLM. You can define your own agents and have them appear in the <b>Chat</b>
                 view. A general overview of the tools available to these agentic chat modes is
                 available below.</p>
+            <p>In AI Positron 9.0, long-running tools, such as transformation scenarios or project
+                searches, can run in the background while the AI continues working. Their progress
+                can be monitored beneath the tool calls, and individual jobs can be stopped. Some
+                tools require <ph keyref="oxygen"/> 29 or newer. See <xref
+                    href="https://www.oxygenxml.com/doc/ug-positron-desktop/ai/background_jobs.html"
+                    format="html" scope="external">Long-Running Tools and Background Jobs</xref>.</p>
+            <p>You can also ask the AI to find a decision from an earlier conversation in the
+                current project, for example, <q>What did we decide about the terminology rules last
+                    week?</q> The AI asks for confirmation before searching or reading past
+                conversations and can open a conversation so you can resume it.</p>
         </section>
         <section id="section_jks_p4y_dhc">
             <title>General Overview of Available Tools</title>
@@ -235,9 +253,11 @@ Apply also this custom Schematron schema...</codeblock></li>
                         <xref
                             href="https://www.oxygenxml.com/doc/ug-addons/topics/terminology-checker-addon.html"
                             format="html" scope="external">Terminology Checker</xref> add-on. Once
-                        you implement the checks, you can simply ask the
-                        AI:<codeblock id="codeblock_d55_b1m_2hc">Fix validation and terminology problems in the generated content 
-before saving it to disk.</codeblock></li>
+                        you implement the checks, you can simply ask the                        AI:<codeblock id="codeblock_d55_b1m_2hc">Fix validation and terminology problems in the generated content 
+	before saving it to disk.</codeblock> In AI Positron 9.0, you can also ask for
+                        terminology checks across XML files in a folder and its subfolders, optionally
+                        filtered by file name. This requires Terminology Checker 4.4.0 or newer;
+                        background execution requires <ph keyref="oxygen"/> 29 or newer.</li>
                     <li>Inspect profiling conditions and understand which profiling attributes,
                         values, and condition sets are currently active.
                         Example:<codeblock>Why is this profiled section excluded from the current output?</codeblock></li>

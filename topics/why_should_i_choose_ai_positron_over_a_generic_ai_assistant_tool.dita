@@ -80,8 +80,8 @@
                             available for vibe writing. These tools can be used to validate XML
                             content, check terminology, refactor XML content by applying XSLT
                             stylesheets, or make changes to a DITA map opened in the DITA Maps
-                            Manager view. More tools are also planned, including tools to validate a
-                            DITA map and check it for completeness.</li>
+                            Manager view. A tool is also available to validate a DITA map or DITA-OT
+                            project file and check it for completeness.</li>
                     </ul>
                 </dd>
             </dlentry>
@@ -118,9 +118,9 @@
                     topics, generating new topics, checking consistency across a documentation
                     project, and making project-wide changes?</dt>
                 <dd>AI Positron's tools allow the LLM to perform project-wide changes. These tools
-                    also allow Oxygen to report validation problems back to the LLM. In the future,
-                    the DITA agent will also include a tool to validate an entire DITA map and check
-                    it for completeness. This feedback helps the LLM make correct changes from the
+                    also allow Oxygen to report validation problems back to the LLM. The DITA agent
+                    also includes a tool to validate a DITA map or DITA-OT project file and check it
+                    for completeness. This feedback helps the LLM make correct changes from the
                     start.</dd>
             </dlentry>
             <dlentry>
@@ -136,6 +136,12 @@
                         checking tools from the running Oxygen application. So AI Positron can be
                         used both as an assistant integrated inside Oxygen and as a provider of
                         Oxygen-specific tools to a third-party AI assistant.</p>
+                    <p>Starting with AI Positron 9.0, you can choose which tools or categories the
+                        Oxygen MCP server shares with connected assistants. Tools from MCP servers
+                        configured in AI Positron are not shared by default; you can opt in to share
+                        them. See the <xref
+                            href="https://www.oxygenxml.com/doc/ug-positron-desktop/ai/oxygen_mcp_server_preferences.html"
+                            format="html" scope="external">Oxygen MCP Server Preferences</xref>.</p>
                 </dd>
             </dlentry>
             <dlentry>

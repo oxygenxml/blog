@@ -79,6 +79,13 @@
       <p>The <xref href="ai_positron.dita"/> has builtin actions to correct grammar or improve
         readability of selected content. Other custom actions based on company specific rules can be
         added.</p>
+      <p>Starting with AI Positron 9.0, you can ask the assistant to check terminology across XML
+        files in a folder and its subfolders, optionally limiting the check to a file-name pattern
+        such as <codeph>*.dita</codeph>. This integration requires Terminology Checker 4.4.0 or
+        newer. With <ph keyref="oxygen"/> 29 or newer, the check can also run in the background,
+        with progress monitoring and the option to stop it. See the <xref
+          href="https://www.oxygenxml.com/ai_positron_desktop/whats_new.html#term_check_folder_desktop"
+          format="html" scope="external">AI Positron 9.0 release notes</xref>.</p>
     </section>
         <section id="section_h1h_msb_g1b">
             <title>Open-source alternatives</title>

@@ -45,7 +45,9 @@
                 existing <b>Google</b> or <b>Github</b> accounts. The first subscription month is
                 free and a <xref href="https://www.oxygenxml.com/ai_positron_service/buy.html"
                   format="html" scope="external">monthly subscription</xref> can be purchased to
-                receive a number of credits each month.</p><p>Team owners can also control which
+                receive a number of credits each month. Starting with AI Positron 9.0, subscribers
+                can purchase extra credits if their plan's credits run out, and team owners can
+                purchase credits for their members.</p><p>Team owners can also control which
                 providers and models are available to their teams and can choose a default model for
                 them.</p><p>You can control which AI engine is used by default for performing
                 actions and for chatting. This can be done from the Preferences page or from the
@@ -118,6 +120,13 @@
         chat history export and import, agent delegation to sub-agents with live conversation tabs,
         the <codeph>compare_documents</codeph> and <codeph>get_profiling_conditions</codeph> tools,
         AI replies to review comments, and improved Oxygen MCP server status reporting.</p>
+      <p>In version 9.0, long-running tools and multiple sub-agents can work in the background while
+        the conversation continues. The AI can also search the current project's previous
+        conversations, with your confirmation, and read only the needed portions of large text
+        attachments. See the <xref
+          href="https://www.oxygenxml.com/ai_positron_desktop/whats_new.html#wn_v9_0"
+          format="html" scope="external">AI Positron 9.0 for Desktop release notes</xref> for
+        details and feature requirements.</p>
     </section>
     <section id="section_hph_m3v_4bc">
       <title>Predefined and Custom Actions, Agents and Skills</title>
@@ -185,8 +194,8 @@
             href="https://www.oxygenxml.com/events/2026/webinar_vibe_authoring_with_oxygen_ai_positron_8.html"
             format="html" scope="external">Webinar: Vibe Authoring with Oxygen AI Positron
             8.0</xref></li>
-        <li><xref href="https://www.oxygenxml.com/ai_positron/whats_new.html" format="html"
-            scope="external">What is new in Oxygen AI Positron 8.5</xref></li>
+        <li><xref href="https://www.oxygenxml.com/ai_positron/whats_new.html#wn_v9_0" format="html"
+            scope="external">What is new in Oxygen AI Positron 9.0</xref></li>
         <li><xref
             href="https://www.oxygenxml.com/events/2023/webinar_ai_as_a_tool_for_technical_content_creation.html"
             format="html" scope="external">Webinar: AI as a Tool for Technical Content Creation
