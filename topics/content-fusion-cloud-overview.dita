@@ -343,4 +343,7 @@
                     <b>Git</b> repository and work on your content.</p>
         </section>
     </body>
+    <related-links>
+        <link href="translate-content-fusion-manual.dita"/>
+    </related-links>
 </topic>

@@ -53,7 +53,6 @@
       </ol>
     </section>
   </body>
-
   <topic id="create-branch">
     <title>Step 1: Create a translation branch</title>
     <body>
@@ -580,5 +579,10 @@ Follow the instructions in `translation/review-prompt.md`, with TARGET_LANG = fr
       <p>So plan the review from the start: translate a pilot, review it, fix the causes, and only
         then translate the whole manual. Then review again after every translation job.</p>
     </body>
-  </topic>
+    <related-links>
+        <link href="the-translation-workflow-for-the-ai-era.dita"/>
+        <link href="translating_your_dita_project.dita"/>
+        <link href="content-fusion-cloud-overview.dita"/>
+    </related-links>
+  </topic>    
 </topic>

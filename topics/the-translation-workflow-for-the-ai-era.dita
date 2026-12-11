@@ -148,4 +148,7 @@ For terms, look them up in ./terms.tbx and reuse the canonical translation there
                     format="html" scope="external">Getting Started with Translation</xref>.</p>
         </section>
     </body>
+    <related-links>
+        <link href="translate-content-fusion-manual.dita"/>
+    </related-links>
 </topic>
