@@ -565,9 +565,7 @@ Follow the instructions in `translation/review-prompt.md`, with TARGET_LANG = fr
     <body>
       <p>In this post, we showed how we used <ph>Content Fusion</ph> to translate one of our own
         manuals, the <b>Content Fusion Cloud</b> user guide, into French. You can follow the same
-        workflow, and adapt it to translate your own DITA publications into any language. You can
-          <xref href="#integrate/french-manual">read the result</xref>: the French manual is
-        published.</p>
+        workflow, and adapt it to translate your own DITA publications into any language.</p>
       <p>Two things turn a fluent translation into one that matches your product:</p>
       <ul>
         <li><b>Teach the agent your product.</b> We showed how to integrate the product's UI strings
