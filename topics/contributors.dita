@@ -75,6 +75,11 @@
                                 format="html" scope="external">Linked In.</xref></entry>
                     </row>
                     <row>
+                        <entry><xref href="https://github.com/radu-pisoi" format="html"
+                                scope="external">Radu Pisoi</xref></entry>
+                        <entry>Software Developer, Content Fusion team. <ph keyref="oxygen"/></entry>
+                    </row>
+                    <row>
                         <entry>Steven Higgs</entry>
                         <entry>Senior Technical Writer. <ph keyref="oxygen"/></entry>
                     </row>
