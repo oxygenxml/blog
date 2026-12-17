@@ -14,9 +14,11 @@
             Fusion CMS (Enterprise and Cloud editions), and the Oxygen XML Author Desktop.</p>
         <p>The <b>Content Fusion Enterprise CMS</b> (installed on the client's premise) and
                 <b>Oxygen XML Author Desktop</b> are available for purchase.</p>
-        <p>The <b>Content Fusion Cloud CMS</b> (installed and hosted by Oxygen) is expected to be
-            released in about 2 months time and is available for testing (email
-                <b>support@oxygenxml.com</b>).</p>
+        <p>The <b>Content Fusion Cloud CMS</b> is hosted by Oxygen and is available to use. For
+            details, see the <xref href="https://www.oxygenxml.com/doc/ug-content-fusion-cloud/"
+                format="html" scope="external">Cloud documentation</xref> and the <xref
+                href="https://www.oxygenxml.com/doc/ug-content-fusion/"
+                format="html" scope="external">Enterprise documentation</xref>.</p>
         <p>
             <table frame="all" rowsep="1" colsep="1" id="table_idj_11z_33c">
                 <tgroup cols="4">
@@ -194,8 +196,9 @@
                         </row>
                         <row>
                             <entry>AI Assistant</entry>
-                            <entry>Yes, optional installation of AI Positron Enterprise (configured
-                                to use each company's LLM connection)</entry>
+                            <entry>Yes, with the optional AI Positron for Content Fusion plugin.
+                                Its built-in connector uses the API keys configured in Content Fusion
+                                Enterprise.</entry>
                             <entry>Yes, optional enablement of AI Positron Subscription-based
                                 assistant that uses the Oxygen AI Positron Service platform</entry>
                             <entry>Yes, by installing the AI Positron add-on that can use either
@@ -248,7 +251,7 @@
                         </row>
                         <row>
                             <entry>Translation support</entry>
-                            <entry>✅(With a steerable AI Agent)</entry>
+                            <entry>✅ (With a steerable AI agent)</entry>
                             <entry>✅ (With a steerable AI Agent)</entry>
                             <entry>Yes, using the optional Fluenta add-on to create xliff files, and
                                 the AI Translator to automatically translate them</entry>

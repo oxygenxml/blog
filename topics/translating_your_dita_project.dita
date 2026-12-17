@@ -35,11 +35,14 @@
       <p><xref href="https://oxygenxml.com/contentfusion" format="html" scope="external">Oxygen
           Content Fusion</xref> is a DITA CMS that has first class Git support and provides a
         translation workflow that uses a steerable AI agent and keeps a translation index in your
-        repository such that each translation job translates only changed topics.</p>
+        repository such that subsequent translation jobs reprocess only topics whose source has
+        changed. For details, see the <xref
+          href="https://www.oxygenxml.com/doc/ug-content-fusion-cloud/topics/cf-ai-translation-running.html"
+          format="html" scope="external">incremental translation documentation</xref>.</p>
       <p>You can read more about this workflow in the <xref
           href="the-translation-workflow-for-the-ai-era.dita">dedicated article</xref> or in the
           <xref
-          href="https://www.oxygenxml.com/doc/versions/9.2/ug-content-fusion-cloud/topics/cf-ai-translation.html"
+          href="https://www.oxygenxml.com/doc/ug-content-fusion-cloud/topics/cf-ai-translation.html"
           format="html" scope="external">user manual</xref>.</p>
     </section>
     <section id="section_olv_ynp_rdb"><title>Working with a Translation Agency</title><p>Ideally

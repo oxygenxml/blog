@@ -23,14 +23,17 @@
                 scope="external">Oxygen Content Fusion</xref>: <b>Contributor</b>. A Contributor
             can edit a project in a private workspace and send the changes to the writers for
             review. Only a writer can put a change into the project.</p>
-        <note>The Contributor role is available in Content Fusion Cloud. It will come to Content
-            Fusion Enterprise in a future release.</note>
+        <note>The Contributor role is available in Content Fusion Cloud and Content Fusion
+            Enterprise. See the <xref
+                href="https://www.oxygenxml.com/doc/ug-content-fusion-cloud/topics/cf-work-as-contributor.html"
+                format="html" scope="external">Contributor documentation</xref>.</note>
         <section id="section_expert">
             <title>How an expert proposes a change</title>
             <p>Say Dana, a field engineer, reads the S100 user guide and sees that it gets the
                 charging time wrong. Dana clicks <uicontrol>Edit Online</uicontrol>, and the topic
                 opens in Dana's personal workspace in Content Fusion. The workspace is a private
-                copy of the project, so nobody else sees the edits yet.</p>
+                copy of the project, so nobody else sees the edits yet. The workflow can also be
+                started from an <uicontrol>Edit Online</uicontrol> link in published PDF output.</p>
             <p>Dana fixes the value. The badge on <uicontrol>Submit for Approval</uicontrol> counts
                 the changed files.</p>
             <p><image href="images/cf-contrib-workspace-fix.png" placement="break"
@@ -50,6 +53,8 @@
                     Owner</uicontrol>. Content Fusion emails Dana to say that Alex took it. The
                 task is also where the two of them talk: they can discuss the change in comments,
                 and Dana can keep editing the files in the task until they agree.</p>
+            <p>The task owner can use the <uicontrol>All Files</uicontrol> tab to choose which
+                files are marked for review without creating a new task.</p>
             <p>When the change is ready, Alex brings it into Alex's own workspace with
                     <uicontrol>Finish integration</uicontrol> &gt; <uicontrol>Integrate in
                     workspace</uicontrol>.</p>

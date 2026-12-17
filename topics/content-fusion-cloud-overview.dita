@@ -39,8 +39,9 @@
                     and manage members, control the subscription, authentication, and security
                     details. <xref href="#topic_nnt_5zn_zhc/section_vkq_hf4_zhc">More
                         details...</xref></li>
-                <li><b>Assign roles</b> in the organization. There are two types of roles:
-                        <b>writers</b> and <b>subject matter experts</b>.</li>
+                <li><b>Assign roles</b> in the organization, including roles for <b>writers</b>,
+                        <b>subject matter experts</b>, and <b>contributors</b> who propose
+                    documentation changes.</li>
                 <li><b>Create projects</b> in your organization. Your projects can be either
                     internal to Content Fusion or synchronized in real time with a private or public
                     project on an existing public <b>Git</b> server like <b>GitHub</b> or
@@ -117,6 +118,15 @@
                 including editing tools and publishing servers that have Git support.</p>
             <p><image href="../images/cf-new--project-git.png" id="image_vy3_j5t_zhc" scale="50"
                 /></p>
+            <p>For content that is not DITA, you can create or import a <b>Generic</b> project.
+                It supports editing and review without DITA-specific features such as publications,
+                publishing, keys, and translation jobs. See the <xref
+                    href="https://www.oxygenxml.com/doc/ug-content-fusion-cloud/topics/cf-projects.html#create-projects" format="html"
+                    scope="external">project documentation</xref>.</p>
+            <p>Git submodules can be used to share topics, warnings, or images across projects.
+                Shared files can be browsed, referenced, searched, and published in a project that
+                includes them, but they are read-only there and must be edited in their source
+                repository.</p>
         </section>
         <section id="section_owb_z5t_zhc">
             <title>Editing Workflow</title>
@@ -130,8 +140,8 @@
                 to create and add new DITA topics in various places.</p>
             <p><image href="../images/cf-edit-publication.png" id="image_zg2_3xt_zhc" scale="50"
                 /></p>
-            <p>The <b>Files</b> and <b>Search</b> views allow you to locate the topics you want to
-                edit either by file name or by keywords. </p>
+            <p>The <b>Files</b> and <b>Explore</b> views allow you to locate the topics you want to
+                edit either by file name or by keywords.</p>
             <p>In the main editor area, you have full <b>DITA XML</b> editing support, support to
                 insert new paragraphs and DITA structure elements, find/replace, edit content,
                 change attributes, apply profiling conditions, insert images, tables, list items,
@@ -162,8 +172,8 @@
         <section id="section_gkx_zjz_dkc">
             <title>Find and Insert References to Keys, Reusable Components and Media
                 Resources</title>
-            <p>The <b>Search</b> view has multiple tabs which allow you to search for resources,
-                components, keys and to insert references to it.<dl id="dl_awy_lkz_dkc">
+            <p>The <b>Explore</b> view has multiple tabs which allow you to search for resources,
+                components, and keys and insert references to them.<dl id="dl_awy_lkz_dkc">
                     <dlentry>
                         <dt>Content</dt>
                         <dd>Find topics containing the search keywords. For each found match you can
@@ -227,6 +237,10 @@
             <p>Once the subject matter expert closes the review process, the writer has specific
                 tools to review and accept the proposals.</p>
             <p><image href="../images/cf-review-accept.png" id="image_nkr_4b5_zhc" scale="50"/></p>
+            <p>Experts can also propose changes from <b>Edit Online</b> links in published WebHelp
+                or PDF output. A contributor prepares changes in a private workspace and submits
+                them as a review task. A project maintainer can then refine and integrate the
+                approved changes. See <xref href="../git-tech-writers/cf_propose_changes.dita"/>.</p>
         </section>
         <section id="section_rvg_wb5_zhc">
             <title>AI Assistant</title>
@@ -273,6 +287,10 @@
             <p>You can choose to also deploy the publication to the <b>Content Fusion Docs
                     Server</b> so that you can preview your changes before porting them to the
                 company web server.</p>
+            <p>The <b>Publication Preview</b> page also provides shareable, lightweight WebHelp
+                previews of a publication on a branch, based on its latest commit, without waiting
+                for a deliverable build. In your workspace, <b>Preview</b> mode includes your
+                uncommitted changes.</p>
         </section>
         <section id="section_kkz_t25_zhc">
             <title>Integration with Oxygen XML Desktop</title>

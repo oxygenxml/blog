@@ -18,6 +18,7 @@
                 <li>Edit</li>
                 <li>Pull incoming commits</li>
                 <li>(Optional) Validate</li>
+                <li>(Optional) Preview</li>
                 <li>Commit</li>
             </ul>
         </p>
@@ -51,14 +52,21 @@
         </section>
         <section id="section_erd_nnv_v2c">
             <title>Edit</title>
-            <p>Use the workspace tools to work on your content. </p>
+            <p>Use the workspace tools to work on your content. The <uicontrol>Explore</uicontrol>
+                view helps you find content, keys, reusable components, and media to insert in your
+                topics.</p>
+            <p>Git submodules can also be used to share content between projects. Shared files can
+                be referenced and published in the consuming project, but they are read-only there
+                and must be edited in their source repository. See the <xref
+                    href="https://www.oxygenxml.com/doc/ug-content-fusion-cloud/topics/cf-git-submodules.html"
+                    format="html" scope="external">Git submodules documentation</xref>.</p>
         </section>
         <section id="section_ljh_qnv_v2c">
             <title>Pull incoming commits</title>
             <p>While you were editing, your collaborators pushed some commits. Before you can commit
                 your changes, you have to integrate theirs first. In rare cases, you might run into
                 merge conflicts. To help you solve them, <xref
-                    href="https://www.oxygenxml.com/doc/versions/8.0/ug-content-fusion/topics/cf-projects-workspace-conflict-resolution.html"
+                    href="https://www.oxygenxml.com/doc/ug-content-fusion/topics/cf-projects-workspace-conflict-resolution.html"
                     format="html" scope="external">Content Fusion has a dedicated merge
                 tool</xref>:</p>
             <p><image href="images/merge-pull-incoming-commits-conflicts.png" id="image_wmf_g4v_v2c"
@@ -69,6 +77,15 @@
             <p>Use the <uicontrol>Problems</uicontrol> view to check if your changes introduce any
                 validation problem or a broken link</p>
             <p><image href="images/cf-problems-view.png" id="image_xz2_r4v_v2c" width="300px"/></p>
+        </section>
+        <section id="section_preview_workspace">
+            <title>Preview</title>
+            <p>Switch to <uicontrol>Preview</uicontrol> mode in your workspace to see the
+                publication with your uncommitted changes. The separate <uicontrol>Publication
+                    Preview</uicontrol> page provides shareable previews based on the last commit of
+                a branch, without waiting for a deliverable build. See the <xref
+                    href="https://www.oxygenxml.com/doc/ug-content-fusion-cloud/topics/cf-publication-preview.html"
+                    format="html" scope="external">Publication Preview documentation</xref>.</p>
         </section>
         <section id="section_rms_34v_v2c">
             <title>Commit</title>
