@@ -113,8 +113,8 @@
                             <entry>DITA Reusable Components list (side view that shows and allows
                                 you to insert all available reusable components, keys and
                                 images)</entry>
-                            <entry>❌</entry>
-                            <entry>✅(since 9.2)</entry>
+                            <entry>✅</entry>
+                            <entry>✅</entry>
                             <entry>✅ </entry>
                         </row>
                         <row>
@@ -169,8 +169,8 @@
                         <row>
                             <entry>Search for references (conrefs, links) to topics or reusable
                                 elements</entry>
-                            <entry>❌</entry>
-                            <entry>❌</entry>
+                            <entry>✅</entry>
+                            <entry>✅</entry>
                             <entry>✅ </entry>
                         </row>
                         <row>
@@ -236,20 +236,20 @@
                         </row>
                         <row>
                             <entry>Add DITA-OT publishing plugins</entry>
-                            <entry>❌</entry>
+                            <entry>❌️</entry>
                             <entry>❌</entry>
                             <entry>✅ </entry>
                         </row>
                         <row>
-                            <entry>Incremental publishing</entry>
-                            <entry>❌</entry>
-                            <entry>❌</entry>
+                            <entry>Live Publication Preview</entry>
+                            <entry>✅</entry>
+                            <entry>✅</entry>
                             <entry>❌</entry>
                         </row>
                         <row>
                             <entry>Translation support</entry>
-                            <entry>❌(WIP)</entry>
-                            <entry>✅ (AI based translation since 9.2)</entry>
+                            <entry>✅(With a steerable AI Agent)</entry>
+                            <entry>✅ (With a steerable AI Agent)</entry>
                             <entry>Yes, using the optional Fluenta add-on to create xliff files, and
                                 the AI Translator to automatically translate them</entry>
                         </row>
