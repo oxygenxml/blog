@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE topic PUBLIC "-//OASIS//DTD DITA Topic//EN" "topic.dtd">
+<topic id="publication-preview">
+  <title>Publication Preview in Oxygen Content Fusion</title>
+  <prolog>
+    <author>Cristi Talau</author>
+    <critdates>
+      <created date="2026-12-17"/>
+    </critdates>
+    <metadata>
+      <keywords>
+        <keyword>Oxygen Content Fusion</keyword>
+        <keyword>Publication Preview</keyword>
+        <keyword>AI Positron</keyword>
+        <keyword>collaboration</keyword>
+        <keyword>review</keyword>
+      </keywords>
+    </metadata>
+  </prolog>
+  <body>
+    <p>Have you ever thanked a colleague for pointing out a mistake in the user guide and then had
+      to explain that you fixed it two weeks ago, but the next edition won’t be published until
+      March?</p>
+    <p>With the new <b>Publication Preview</b> feature in <ph>Oxygen Content Fusion</ph>, you can
+      give your colleagues a link to the guide you're working on. Each time they open the link or
+      refresh the page, they'll see the latest changes committed to the branch you shared. You don't
+      need to schedule periodic builds just to keep a copy of the guide up to date for them.</p>
+    <p>Let's say Alex, the technical writer working on the March edition of the S100 user guide,
+      wants to know where customers get stuck. Who better to ask than Dana, the field engineer who
+      shows them how to use the S100 every day?</p>
+    <p>To share the work in progress, Alex can share a Publication Preview link with anyone who has
+      access to the project, including collaborators such as Dana. This works for any publication on
+      any branch.</p>
+    <section id="where-to-look">
+      <title>Where would you look for the answer?</title>
+      <p>Whenever Dana shows customers how to charge the S100, someone asks how they'll know when
+        the battery is fully charged. The published guide tells them how long charging takes, but
+        nowhere does it explain what to look for on the device.</p>
+      <p>Before reporting the omission, Dana opens the preview and searches for "fully charged." It
+        turns out that Alex has already addressed part of the problem by adding a table that
+        explains what each of the indicator lights means.</p>
+      <fig id="fig_preview_page">
+        <title>The Publication Preview page</title>
+        <image href="../images/publication-preview-page.png" placement="break" scalefit="yes">
+          <alt>The Publication Preview page of the S100 User Guide on the march-edition branch. The
+            table of contents is on the left. The Indicator lights topic fills the rest of the page,
+            and its table says that a solid green battery light means the battery is fully
+            charged.</alt>
+        </image>
+      </fig>
+      <p>But would someone following the charging instructions think to look for that table? Dana
+        reads through the procedure in the preview and finds that it still ends as soon as the
+        customer plugs in the charger. With the March edition still in the works, Dana can help put
+        the answer right where customers need it.</p>
+    </section>
+    <section id="contributing">
+      <title>Contributing from the preview</title>
+      <p>Dana has a <b>Contributor</b> license and Alex has added Dana to the project as a
+          <b>Collaborator</b>. In a private workspace, Dana can either edit the topic directly or
+        ask <ph>Oxygen AI Positron</ph> to make the change. With the charging instructions open in
+        preview mode, Dana types the following request.</p>
+      <lq>“Could you add a sentence at the end of the charging procedure explaining how to tell when
+        the battery is fully charged? You’ll find the details in the table of indicator
+        lights.”</lq>
+      <p>Positron updates the underlying DITA file and the preview updates automatically. <b>Dana
+          can work entirely in the preview, without opening the DITA source.</b> When the new
+        sentence appears, Dana can read the instructions as they'll appear in the guide, follow
+        them with the S100 in hand and check that the description matches what happens on the
+        device.</p>
+      <fig id="fig_workspace_preview">
+        <title>Asking AI Positron from the live preview</title>
+        <image href="../images/publication-preview-workspace.png" placement="break"
+          scalefit="yes">
+          <alt>Dana's personal workspace in preview mode. The AI Positron panel shows Dana's request
+            and the answer, which says that Positron changed charging-the-battery.dita. The preview
+            of the Charging the battery topic now ends with a Results section: "When the battery
+            light turns solid green, the battery is fully charged." The header holds the Submit for
+            Approval button, which shows one pending change.</alt>
+        </image>
+      </fig>
+      <p>Once the instructions read well, Dana clicks <uicontrol>Submit for Approval</uicontrol>
+        and explains why customers need this information at the end of the procedure. Content
+        Fusion creates a review task where Alex and Dana can discuss the wording. Once Alex
+        integrates and commits the change, Dana can follow the Publication Preview link and see the
+        new sentence in the March edition.</p>
+    </section>
+    <section id="open-invitation">
+      <title>An open invitation to contribute</title>
+      <p>Without the preview, Alex might have replied, "Thanks, I added that information two weeks
+        ago." And that might have been the end of the conversation. What Dana knew from watching
+        customers use the S100 was <i>when</i> they needed that information.</p>
+      <p>The next time you start work on a new edition of a guide, try sharing the preview early
+        with your colleagues who use it in their day-to-day work. They can come back to
+        the same link whenever a customer asks a question, see what you've already covered and help
+        you fill in the gaps while the conversation is still fresh in their minds.</p>
+    </section>
+    <section id="video">
+      <title>See it in action</title>
+      <p>This video shows how to share a Publication Preview link, and how to edit a topic and
+        check the result in the live preview of your workspace.</p>
+      <object data="https://www.youtube.com/embed/FWSRMQwJ7Zw" outputclass="iframe" width="560"
+        height="315">
+        <param name="allowfullscreen"/>
+      </object>
+      <p>You can also <xref href="https://youtu.be/FWSRMQwJ7Zw" format="html" scope="external">watch
+          the video on YouTube</xref>.</p>
+    </section>
+  </body>
+  <related-links>
+    <link href="../git-tech-writers/cf_propose_changes.dita"/>
+  </related-links>
+</topic>
