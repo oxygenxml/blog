@@ -238,7 +238,8 @@
                 tools to review and accept the proposals.</p>
             <p><image href="../images/cf-review-accept.png" id="image_nkr_4b5_zhc" scale="50"/></p>
             <p>Experts can also propose changes from <b>Edit Online</b> links in published WebHelp
-                or PDF output. A contributor prepares changes in a private workspace and submits
+                or PDF output, or by selecting <b>Open in my workspace</b> in the <b>Publication
+                    Preview</b>. A contributor prepares changes in a private workspace and submits
                 them as a review task. A project maintainer can then refine and integrate the
                 approved changes. See <xref href="../git-tech-writers/cf_propose_changes.dita"/>.</p>
         </section>
